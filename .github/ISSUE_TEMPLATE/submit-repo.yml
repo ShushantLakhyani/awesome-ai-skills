@@ -1,0 +1,25 @@
+name: Submit a repo
+description: Made one or found one? Send it over.
+title: "Repo: "
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link to the GitHub repo
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What did it do for you?
+      description: One or two honest sentences. This issue is public, so no private details.
+    validations:
+      required: true
+  - type: dropdown
+    id: mine
+    attributes:
+      label: Did you make it?
+      options: ["No, I just like it", "Yes, it's mine"]
+    validations:
+      required: true

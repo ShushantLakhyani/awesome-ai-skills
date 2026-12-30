@@ -14,7 +14,7 @@ Matt Pocock's own daily toolkit. Get your plan grilled until the holes show, tur
 npx skills add mattpocock/skills
 ```
 
-360k stars. License: MIT. 4 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [558baad](https://github.com/mattpocock/skills/tree/558baad362af1352fb24c7998d758ba15ed8d581) on 2026-12-29.
+361k stars. License: MIT. 4 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [558baad](https://github.com/mattpocock/skills/tree/558baad362af1352fb24c7998d758ba15ed8d581) on 2026-12-29.
 
 ## [obra/superpowers](https://github.com/obra/superpowers)
 

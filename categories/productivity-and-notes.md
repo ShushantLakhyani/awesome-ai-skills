@@ -14,4 +14,4 @@ The Obsidian team's own skills. Your agent learns to write proper linked notes, 
 npx skills add obsidianmd/obsidian-skills
 ```
 
-60.2k stars. License: MIT. No code files in its skills. Reviewed at [43d0e1f](https://github.com/obsidianmd/obsidian-skills/tree/43d0e1faa2c671b07264cfd5e2406d6f5745eba5) on 2026-12-29.
+60.3k stars. License: MIT. No code files in its skills. Reviewed at [43d0e1f](https://github.com/obsidianmd/obsidian-skills/tree/43d0e1faa2c671b07264cfd5e2406d6f5745eba5) on 2026-12-29.

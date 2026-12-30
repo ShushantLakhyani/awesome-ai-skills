@@ -14,4 +14,4 @@ Paste in a stiff draft and get back something that sounds like you wrote it. It 
 npx skills add blader/humanizer
 ```
 
-85.6k stars. License: MIT. No code files in its skills. Reviewed at [897c4c2](https://github.com/blader/humanizer/tree/897c4c2d4ba6af94e842382c0a1df9fea419e121) on 2026-12-29.
+85.8k stars. License: MIT. No code files in its skills. Reviewed at [897c4c2](https://github.com/blader/humanizer/tree/897c4c2d4ba6af94e842382c0a1df9fea419e121) on 2026-12-29.

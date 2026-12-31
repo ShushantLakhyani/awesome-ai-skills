@@ -14,7 +14,7 @@ Turns your agent into a security reviewer. Point it at a codebase or a single ch
 npx skills add cloudflare/security-audit-skill
 ```
 
-91.2k stars. License: MIT. 40 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [ff8913c](https://github.com/cloudflare/security-audit-skill/tree/ff8913ca900023b4b50b7d0db54fb9c321d7d29f) on 2026-12-29.
+91.4k stars. License: MIT. 40 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [ff8913c](https://github.com/cloudflare/security-audit-skill/tree/ff8913ca900023b4b50b7d0db54fb9c321d7d29f) on 2026-12-29.
 
 ## [trailofbits/skills](https://github.com/trailofbits/skills)
 

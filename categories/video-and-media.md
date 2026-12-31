@@ -2,6 +2,22 @@
 
 Video, images, audio and motion. [Back to the main page](../README.md) or [search everything](https://shushantlakhyani.github.io/awesome-ai-skills/).
 
+## [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
+
+Make videos from web pages with your agent and render them to MP4. Usage tracking and agent written feedback can be on by default, so switch telemetry off if you prefer. Some features are paid.
+
+**Best for:** Creators and marketers who want videos they can edit by asking
+
+**Skills inside (23):** agent-wrapped, canopy-part-title, captions-overlay, changelog-video, code-slice-hero, cuboid-carousel, cut-the-curve, figma, frost-sequence-camera-orbit, glass-shard-title, hyperframes, hyperframes-cli and 11 more
+
+```bash
+npx skills add heygen-com/hyperframes
+```
+
+117k stars. License: Apache-2.0. 231 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [fac9226](https://github.com/heygen-com/hyperframes/tree/fac922613eaec94df92d3f48b697bea54fc1c4c5) on 2026-12-31.
+
+Reviewer's note on scan warnings: The flagged line only lists AWS sign in options as a requirement for the optional cloud rendering that you run yourself.
+
 ## [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 
 Directs your agent to make launch films and motion graphics from code. It can fetch stock media and sounds from other sites, so check their licenses before you publish.
@@ -14,4 +30,4 @@ Directs your agent to make launch films and motion graphics from code. It can fe
 npx skills add Leonxlnx/cinetic
 ```
 
-15.9k stars. License: MIT. 287 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [07e41b2](https://github.com/Leonxlnx/cinetic/tree/07e41b240ad41e3831732b2257e491882b6c4ef3) on 2026-12-30.
+16.5k stars. License: MIT. 287 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [07e41b2](https://github.com/Leonxlnx/cinetic/tree/07e41b240ad41e3831732b2257e491882b6c4ef3) on 2026-12-30.

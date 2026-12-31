@@ -14,4 +14,20 @@ Paste in a stiff draft and get back something that sounds like you wrote it. It 
 npx skills add blader/humanizer
 ```
 
-85.8k stars. License: MIT. No code files in its skills. Reviewed at [897c4c2](https://github.com/blader/humanizer/tree/897c4c2d4ba6af94e842382c0a1df9fea419e121) on 2026-12-29.
+86.1k stars. License: MIT. No code files in its skills. Reviewed at [897c4c2](https://github.com/blader/humanizer/tree/897c4c2d4ba6af94e842382c0a1df9fea419e121) on 2026-12-29.
+
+## [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing)
+
+Spots the habits that make a draft sound machine written and rewrites them using only the facts you gave. Built for English, and its score is a hint, not proof of anything.
+
+**Best for:** Anyone who drafts with AI and wants it to read like a person
+
+**Skills inside (7):** ai-writing-detector, avoid-ai-writing, avoid-ai-writing-router, false-positive-reviewer, file-edit-in-place, preservation-verifier, voice-preserving-rewriter
+
+```bash
+npx skills add conorbronsdon/avoid-ai-writing
+```
+
+7.1k stars. License: MIT. 112 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [c24900b](https://github.com/conorbronsdon/avoid-ai-writing/tree/c24900b86ac6059469b3d3de86f16dc1270498fb) on 2026-12-31.
+
+Reviewer's note on scan warnings: The flagged lines are test cases that plant a fake instruction inside sample text, to check that the skill treats it as text and does not obey it.

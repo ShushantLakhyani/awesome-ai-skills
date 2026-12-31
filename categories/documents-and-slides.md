@@ -18,6 +18,20 @@ npx skills add anthropics/skills
 
 Reviewer's note on scan warnings: Two hits are install lines and a warning about untrusted ones in Anthropic's own command line docs. The others are code comments explaining how a script refuses to read private keys.
 
+## [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
+
+Clean, editorial looking diagrams and charts as web files you can export to images or PDF, styled to match your brand.
+
+**Best for:** Anyone who needs a diagram that doesn't look like a default template
+
+**Skills inside (2):** diagram-design, security-report-validation
+
+```bash
+npx skills add cathrynlavery/diagram-design
+```
+
+84.9k stars. License: MIT. 12 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [faa9d4f](https://github.com/cathrynlavery/diagram-design/tree/faa9d4fdd6a57736fa5061c33e97e0e6ce86b16f) on 2026-12-31.
+
 ## [tw93/Kami](https://github.com/tw93/Kami)
 
 Turns your content into nicely typeset one-pagers, reports, resumes and slides as PDF or images. Its default Chinese font is free for personal use only.
@@ -30,4 +44,4 @@ Turns your content into nicely typeset one-pagers, reports, resumes and slides a
 npx skills add tw93/Kami
 ```
 
-13.3k stars. License: MIT. 30 code files in its skills, so read before you run. Some skills mention network requests. Reviewed at [6cafcbc](https://github.com/tw93/Kami/tree/6cafcbccc200dc0bed295219915a3c8034150501) on 2026-12-30.
+13.4k stars. License: MIT. 30 code files in its skills, so read before you run. Some skills mention network requests. Reviewed at [6cafcbc](https://github.com/tw93/Kami/tree/6cafcbccc200dc0bed295219915a3c8034150501) on 2026-12-30.

@@ -14,7 +14,7 @@ A huge science library for agents, from genomics and drug discovery to astronomy
 npx skills add K-Dense-AI/scientific-agent-skills
 ```
 
-62.2k stars. License: MIT. 530 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [cf1d86a](https://github.com/K-Dense-AI/scientific-agent-skills/tree/cf1d86a151032053f89089b79f24642240b754cb) on 2026-12-29.
+62.3k stars. License: MIT. 530 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [cf1d86a](https://github.com/K-Dense-AI/scientific-agent-skills/tree/cf1d86a151032053f89089b79f24642240b754cb) on 2026-12-29.
 
 Reviewer's note on scan warnings: Two hits are documented install lines from the tools those skills cover, and one is a safety page that quotes a prompt attack to warn about it.
 
@@ -31,3 +31,17 @@ npx skills add DenisSergeevitch/ex-ussr-kinship-research
 ```
 
 3.9k stars. License: MIT. 66 code files in its skills, so read before you run. Some skills mention network requests. Reviewed at [f146bc7](https://github.com/DenisSergeevitch/ex-ussr-kinship-research/tree/f146bc76363cf47bcfc1661cddf82090864eb250) on 2026-12-30.
+
+## [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize)
+
+Turns a question into a step by step interactive lesson in a single web page, with diagrams or 3D scenes and cited sources. It can use a lot of tokens.
+
+**Best for:** Students, teachers and curious people who learn by seeing
+
+**Skills inside (1):** visualize
+
+```bash
+npx skills add Aaryan1524/Visualize
+```
+
+3.4k stars. License: MIT. 559 code files in its skills, so read before you run. Some skills mention network requests. Reviewed at [7acb74b](https://github.com/Aaryan1524/Visualize/tree/7acb74bc8aa800a1290f4f4fcf1f7b352c13e29b) on 2026-12-31.

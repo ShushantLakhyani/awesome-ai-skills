@@ -2,6 +2,20 @@
 
 Engines, scenes and game design. [Back to the main page](../README.md) or [search everything](https://shushantlakhyani.github.io/awesome-ai-skills/).
 
+## [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
+
+Makes 2D game sprites, animations and maps with your agent. If it finds an image or video API key it can spend on it without asking each time, so set limits first.
+
+**Best for:** Hobby game makers who need art to go with their code
+
+**Skills inside (5):** codeart2d, generate2dmap, generate2dmedia, generate2dsprite, video2dsprite
+
+```bash
+npx skills add 0x0funky/agent-sprite-forge
+```
+
+15.1k stars. License: MIT. 120 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [b04eff2](https://github.com/0x0funky/agent-sprite-forge/tree/b04eff2879d7197150dc0cc62ced638d3f0ddeb8) on 2026-12-31.
+
 ## [xikhar/pixelcore](https://github.com/xikhar/pixelcore)
 
 A pixel art engine and skill for building animated scenes, loops and small games in the browser. It needs Node and Chrome, and a single piece can take a long, token hungry run.
@@ -28,4 +42,4 @@ Film a real place on your phone and have your agent rebuild it in Blender, with 
 npx skills add TiElixir/blender-anything
 ```
 
-2.8k stars. License: MIT. 12 code files in its skills, so read before you run. Reviewed at [04adc9f](https://github.com/TiElixir/blender-anything/tree/04adc9f1490c1af231711d3dea0bd6f707900f00) on 2026-12-30.
+2.9k stars. License: MIT. 12 code files in its skills, so read before you run. Reviewed at [04adc9f](https://github.com/TiElixir/blender-anything/tree/04adc9f1490c1af231711d3dea0bd6f707900f00) on 2026-12-30.

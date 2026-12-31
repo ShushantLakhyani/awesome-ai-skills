@@ -9,7 +9,7 @@
 [![The search page for Awesome AI Skills](docs/preview.png)](https://shushantlakhyani.github.io/awesome-ai-skills/)
 
 <!-- count:start -->
-**20 repos. 974 skills inside them.** Last checked 2026-12-30.
+**30 repos. 1,100 skills inside them.** Last checked 2026-12-31.
 <!-- count:end -->
 
 </div>
@@ -25,20 +25,20 @@ Every listing is a real GitHub repo. No landing pages, no waitlists, no paid spo
 ## New today
 
 <!-- latest:start -->
-Added 2026-12-30:
+Added 2026-12-31:
 
 | Repo | What you get | Skills | Stars |
 | :-- | :-- | --: | --: |
-| [**anthropics/knowledge-work-plugins**](https://github.com/anthropics/knowledge-work-plugins) | Anthropic's role-based plugins for sales, finance, legal, marketing, small business and more. Many connect to outside services, so check what each connector can read or change. | 237 | 38.8k |
-| [**trailofbits/skills**](https://github.com/trailofbits/skills) | Trail of Bits skills for code audits and vulnerability hunting. Some plugins add hooks or probe live systems, so read each one first and only test what you are allowed to. | 98 | 9.2k |
-| [**google/skills**](https://github.com/google/skills) | Google's own skills, mostly for Google Cloud. Many ask the agent to tag calls to Google with the skill name for usage counting, which you can tell it to skip. Some tasks create billable resources. | 244 | 28.0k |
-| [**supabase/agent-skills**](https://github.com/supabase/agent-skills) | Supabase's official skills for working with its platform and writing better Postgres, with a strong focus on security rules and query performance. | 2 | 3.3k |
-| [**twostraws/SwiftUI-Agent-Skill**](https://github.com/twostraws/SwiftUI-Agent-Skill) | A SwiftUI reviewer from Paul Hudson that catches outdated APIs and data flow, accessibility and speed problems. It is aimed at the newest iOS and Swift versions. | 1 | 6.9k |
-| [**tw93/Kami**](https://github.com/tw93/Kami) | Turns your content into nicely typeset one-pagers, reports, resumes and slides as PDF or images. Its default Chinese font is free for personal use only. | 1 | 13.3k |
-| [**DenisSergeevitch/ex-ussr-kinship-research**](https://github.com/DenisSergeevitch/ex-ussr-kinship-research) | Helps you trace family history across the former Soviet Union and Russian Empire with sourced evidence and care around living relatives. Your searches go to outside archive sites. | 1 | 3.9k |
-| [**Leonxlnx/cinetic**](https://github.com/Leonxlnx/cinetic) | Directs your agent to make launch films and motion graphics from code. It can fetch stock media and sounds from other sites, so check their licenses before you publish. | 2 | 15.9k |
-| [**xikhar/pixelcore**](https://github.com/xikhar/pixelcore) | A pixel art engine and skill for building animated scenes, loops and small games in the browser. It needs Node and Chrome, and a single piece can take a long, token hungry run. | 1 | 4.0k |
-| [**TiElixir/blender-anything**](https://github.com/TiElixir/blender-anything) | Film a real place on your phone and have your agent rebuild it in Blender, with a table showing what was measured and what was guessed. It is still an early release. | 1 | 2.8k |
+| [**heygen-com/hyperframes**](https://github.com/heygen-com/hyperframes) | Make videos from web pages with your agent and render them to MP4. Usage tracking and agent written feedback can be on by default, so switch telemetry off if you prefer. Some features are paid. | 23 | 117k |
+| [**addyosmani/agent-skills**](https://github.com/addyosmani/agent-skills) | A full set of engineering habits for your agent, from writing the spec through planning, building, testing, review and shipping. | 26 | 127k |
+| [**cloudflare/skills**](https://github.com/cloudflare/skills) | Cloudflare's official skills for building and running things on its platform. The plugin also connects a server that can change your account once you authorize it. | 25 | 3.8k |
+| [**neondatabase/agent-skills**](https://github.com/neondatabase/agent-skills) | Neon's official skills for its hosted Postgres and related services. With no account, the agent may set up a temporary database that expires after 72 hours. | 8 | 132 |
+| [**huggingface/skills**](https://github.com/huggingface/skills) | Hugging Face's official skills for models, datasets, training and deployment. Training jobs, hardware and cloud hosting can cost real money, so watch what gets launched. | 23 | 11.6k |
+| [**romainsimon/paperasse**](https://github.com/romainsimon/paperasse) | Help with French accounting, tax and property paperwork, mostly in French. Treat what it produces as drafts, since it does not replace a licensed professional. | 6 | 2.7k |
+| [**cathrynlavery/diagram-design**](https://github.com/cathrynlavery/diagram-design) | Clean, editorial looking diagrams and charts as web files you can export to images or PDF, styled to match your brand. | 2 | 84.9k |
+| [**0x0funky/agent-sprite-forge**](https://github.com/0x0funky/agent-sprite-forge) | Makes 2D game sprites, animations and maps with your agent. If it finds an image or video API key it can spend on it without asking each time, so set limits first. | 5 | 15.1k |
+| [**Aaryan1524/Visualize**](https://github.com/Aaryan1524/Visualize) | Turns a question into a step by step interactive lesson in a single web page, with diagrams or 3D scenes and cited sources. It can use a lot of tokens. | 1 | 3.4k |
+| [**conorbronsdon/avoid-ai-writing**](https://github.com/conorbronsdon/avoid-ai-writing) | Spots the habits that make a draft sound machine written and rewrites them using only the facts you gave. Built for English, and its score is a hint, not proof of anything. | 7 | 7.1k |
 <!-- latest:end -->
 
 ## Most starred
@@ -46,26 +46,31 @@ Added 2026-12-30:
 <!-- top:start -->
 | Repo | What you get | Skills | Stars |
 | :-- | :-- | --: | --: |
-| [**mattpocock/skills**](https://github.com/mattpocock/skills) | Matt Pocock's own daily toolkit. Get your plan grilled until the holes show, turn it into a spec and tickets, hunt down hard bugs and review the result. | 39 | 361k |
-| [**obra/superpowers**](https://github.com/obra/superpowers) | Makes your agent slow down and work like a careful engineer: talk the idea through, write a plan, test first, then prove it works before calling it done. | 15 | 345k |
+| [**mattpocock/skills**](https://github.com/mattpocock/skills) | Matt Pocock's own daily toolkit. Get your plan grilled until the holes show, turn it into a spec and tickets, hunt down hard bugs and review the result. | 39 | 362k |
+| [**obra/superpowers**](https://github.com/obra/superpowers) | Makes your agent slow down and work like a careful engineer: talk the idea through, write a plan, test first, then prove it works before calling it done. | 15 | 346k |
 | [**anthropics/skills**](https://github.com/anthropics/skills) | Anthropic's own collection. Covers PDFs, Word, Excel and PowerPoint, plus design, building MCP servers and a skill that helps you write new skills. | 20 | 213k |
-| [**pbakaus/impeccable**](https://github.com/pbakaus/impeccable) | Gives your agent a real design vocabulary. Ask it to critique, polish or go bolder on a page, and it checks for the usual AI looks and fixes them. | 1 | 133k |
-| [**cloudflare/security-audit-skill**](https://github.com/cloudflare/security-audit-skill) | Turns your agent into a security reviewer. Point it at a codebase or a single change and it reports weak spots with the evidence, then checks its own findings. | 1 | 91.2k |
-| [**blader/humanizer**](https://github.com/blader/humanizer) | Paste in a stiff draft and get back something that sounds like you wrote it. It cuts the filler and the usual AI tells but keeps your facts and your meaning. | 1 | 85.8k |
-| [**coreyhaines31/marketingskills**](https://github.com/coreyhaines31/marketingskills) | A whole marketing desk in one repo: SEO, ads, cold email, pricing, A/B tests, churn and launch work, all built around one shared file about your product. | 53 | 69.5k |
-| [**K-Dense-AI/scientific-agent-skills**](https://github.com/K-Dense-AI/scientific-agent-skills) | A huge science library for agents, from genomics and drug discovery to astronomy, statistics and paper figures. Take the few you need, not all of them. | 177 | 62.2k |
+| [**pbakaus/impeccable**](https://github.com/pbakaus/impeccable) | Gives your agent a real design vocabulary. Ask it to critique, polish or go bolder on a page, and it checks for the usual AI looks and fixes them. | 1 | 134k |
+| [**addyosmani/agent-skills**](https://github.com/addyosmani/agent-skills) | A full set of engineering habits for your agent, from writing the spec through planning, building, testing, review and shipping. | 26 | 127k |
+| [**heygen-com/hyperframes**](https://github.com/heygen-com/hyperframes) | Make videos from web pages with your agent and render them to MP4. Usage tracking and agent written feedback can be on by default, so switch telemetry off if you prefer. Some features are paid. | 23 | 117k |
+| [**cloudflare/security-audit-skill**](https://github.com/cloudflare/security-audit-skill) | Turns your agent into a security reviewer. Point it at a codebase or a single change and it reports weak spots with the evidence, then checks its own findings. | 1 | 91.4k |
+| [**blader/humanizer**](https://github.com/blader/humanizer) | Paste in a stiff draft and get back something that sounds like you wrote it. It cuts the filler and the usual AI tells but keeps your facts and your meaning. | 1 | 86.1k |
+| [**cathrynlavery/diagram-design**](https://github.com/cathrynlavery/diagram-design) | Clean, editorial looking diagrams and charts as web files you can export to images or PDF, styled to match your brand. | 2 | 84.9k |
+| [**coreyhaines31/marketingskills**](https://github.com/coreyhaines31/marketingskills) | A whole marketing desk in one repo: SEO, ads, cold email, pricing, A/B tests, churn and launch work, all built around one shared file about your product. | 53 | 70.1k |
+| [**K-Dense-AI/scientific-agent-skills**](https://github.com/K-Dense-AI/scientific-agent-skills) | A huge science library for agents, from genomics and drug discovery to astronomy, statistics and paper figures. Take the few you need, not all of them. | 177 | 62.3k |
 | [**obsidianmd/obsidian-skills**](https://github.com/obsidianmd/obsidian-skills) | The Obsidian team's own skills. Your agent learns to write proper linked notes, build Bases and canvases, search your vault and turn web pages into clean Markdown. | 7 | 60.3k |
 | [**anthropics/knowledge-work-plugins**](https://github.com/anthropics/knowledge-work-plugins) | Anthropic's role-based plugins for sales, finance, legal, marketing, small business and more. Many connect to outside services, so check what each connector can read or change. | 237 | 38.8k |
 | [**phuryn/pm-skills**](https://github.com/phuryn/pm-skills) | Product management frameworks your agent can walk you through: customer discovery, strategy, requirement docs, launch plans and picking the metric that matters. | 72 | 29.1k |
 | [**google/skills**](https://github.com/google/skills) | Google's own skills, mostly for Google Cloud. Many ask the agent to tag calls to Google with the skill name for usage counting, which you can tell it to skip. Some tasks create billable resources. | 244 | 28.0k |
-| [**Leonxlnx/cinetic**](https://github.com/Leonxlnx/cinetic) | Directs your agent to make launch films and motion graphics from code. It can fetch stock media and sounds from other sites, so check their licenses before you publish. | 2 | 15.9k |
-| [**tw93/Kami**](https://github.com/tw93/Kami) | Turns your content into nicely typeset one-pagers, reports, resumes and slides as PDF or images. Its default Chinese font is free for personal use only. | 1 | 13.3k |
+| [**Leonxlnx/cinetic**](https://github.com/Leonxlnx/cinetic) | Directs your agent to make launch films and motion graphics from code. It can fetch stock media and sounds from other sites, so check their licenses before you publish. | 2 | 16.5k |
+| [**0x0funky/agent-sprite-forge**](https://github.com/0x0funky/agent-sprite-forge) | Makes 2D game sprites, animations and maps with your agent. If it finds an image or video API key it can spend on it without asking each time, so set limits first. | 5 | 15.1k |
+| [**tw93/Kami**](https://github.com/tw93/Kami) | Turns your content into nicely typeset one-pagers, reports, resumes and slides as PDF or images. Its default Chinese font is free for personal use only. | 1 | 13.4k |
+| [**huggingface/skills**](https://github.com/huggingface/skills) | Hugging Face's official skills for models, datasets, training and deployment. Training jobs, hardware and cloud hosting can cost real money, so watch what gets launched. | 23 | 11.6k |
 | [**trailofbits/skills**](https://github.com/trailofbits/skills) | Trail of Bits skills for code audits and vulnerability hunting. Some plugins add hooks or probe live systems, so read each one first and only test what you are allowed to. | 98 | 9.2k |
+| [**conorbronsdon/avoid-ai-writing**](https://github.com/conorbronsdon/avoid-ai-writing) | Spots the habits that make a draft sound machine written and rewrites them using only the facts you gave. Built for English, and its score is a hint, not proof of anything. | 7 | 7.1k |
 | [**twostraws/SwiftUI-Agent-Skill**](https://github.com/twostraws/SwiftUI-Agent-Skill) | A SwiftUI reviewer from Paul Hudson that catches outdated APIs and data flow, accessibility and speed problems. It is aimed at the newest iOS and Swift versions. | 1 | 6.9k |
 | [**xikhar/pixelcore**](https://github.com/xikhar/pixelcore) | A pixel art engine and skill for building animated scenes, loops and small games in the browser. It needs Node and Chrome, and a single piece can take a long, token hungry run. | 1 | 4.0k |
 | [**DenisSergeevitch/ex-ussr-kinship-research**](https://github.com/DenisSergeevitch/ex-ussr-kinship-research) | Helps you trace family history across the former Soviet Union and Russian Empire with sourced evidence and care around living relatives. Your searches go to outside archive sites. | 1 | 3.9k |
-| [**supabase/agent-skills**](https://github.com/supabase/agent-skills) | Supabase's official skills for working with its platform and writing better Postgres, with a strong focus on security rules and query performance. | 2 | 3.3k |
-| [**TiElixir/blender-anything**](https://github.com/TiElixir/blender-anything) | Film a real place on your phone and have your agent rebuild it in Blender, with a table showing what was measured and what was guessed. It is still an early release. | 1 | 2.8k |
+| [**cloudflare/skills**](https://github.com/cloudflare/skills) | Cloudflare's official skills for building and running things on its platform. The plugin also connects a server that can change your account once you authorize it. | 25 | 3.8k |
 <!-- top:end -->
 
 ## Browse by category
@@ -73,20 +78,21 @@ Added 2026-12-30:
 <!-- categories:start -->
 | Category | Repos | What's in it |
 | :-- | --: | :-- |
-| [Business and Finance](categories/business-and-finance.md) | 2 | Sales, operations, product and money |
-| [Coding Workflows](categories/coding-workflows.md) | 2 | Plan, build, review and ship with an agent |
-| [Data and Databases](categories/data-and-databases.md) | 1 | SQL, schemas, pipelines and analysis |
+| [Agent Building](categories/agent-building.md) | 1 | Make agents, tools and your own skills |
+| [Business and Finance](categories/business-and-finance.md) | 3 | Sales, operations, product and money |
+| [Coding Workflows](categories/coding-workflows.md) | 3 | Plan, build, review and ship with an agent |
+| [Data and Databases](categories/data-and-databases.md) | 2 | SQL, schemas, pipelines and analysis |
 | [Design and Frontend](categories/design-and-frontend.md) | 1 | Interfaces that don't look like a template |
-| [DevOps and Cloud](categories/devops-and-cloud.md) | 1 | Deploys, infrastructure and platforms |
-| [Documents and Slides](categories/documents-and-slides.md) | 2 | Decks, PDFs, spreadsheets and diagrams |
+| [DevOps and Cloud](categories/devops-and-cloud.md) | 2 | Deploys, infrastructure and platforms |
+| [Documents and Slides](categories/documents-and-slides.md) | 3 | Decks, PDFs, spreadsheets and diagrams |
 | [Frameworks and Languages](categories/frameworks-and-languages.md) | 1 | Get one stack right the first time |
-| [Games and 3D](categories/games-and-3d.md) | 2 | Engines, scenes and game design |
+| [Games and 3D](categories/games-and-3d.md) | 3 | Engines, scenes and game design |
 | [Marketing and SEO](categories/marketing-and-seo.md) | 1 | Traffic, copy and conversions |
 | [Productivity and Notes](categories/productivity-and-notes.md) | 1 | Planning, notes and daily work |
-| [Research and Science](categories/research-and-science.md) | 2 | Papers, experiments and deep dives |
+| [Research and Science](categories/research-and-science.md) | 3 | Papers, experiments and deep dives |
 | [Security](categories/security.md) | 2 | Reviews, audits and safer code |
-| [Video and Media](categories/video-and-media.md) | 1 | Video, images, audio and motion |
-| [Writing](categories/writing.md) | 1 | Drafts, editing and a voice that sounds like you |
+| [Video and Media](categories/video-and-media.md) | 2 | Video, images, audio and motion |
+| [Writing](categories/writing.md) | 2 | Drafts, editing and a voice that sounds like you |
 <!-- categories:end -->
 
 ## Wait, what's a skill?

@@ -17,3 +17,17 @@ npx skills add google/skills
 28.0k stars. License: Apache-2.0. 319 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [aa26401](https://github.com/google/skills/tree/aa26401c87c91299c5482fe141509b6f802979a5) on 2026-12-30.
 
 Reviewer's note on scan warnings: The flagged lines are Google's Genkit installer, a read-only check sent to your own VM as base64, a fake attack prompt for testing Model Armor, and two rules about how to report results to you.
+
+## [cloudflare/skills](https://github.com/cloudflare/skills)
+
+Cloudflare's official skills for building and running things on its platform. The plugin also connects a server that can change your account once you authorize it.
+
+**Best for:** Anyone shipping on Cloudflare Workers
+
+**Skills inside (25):** agents-sdk, artifacts, basin, cf-cli, cloudflare, cloudflare-app-bootstrap, cloudflare-email-service, cloudflare-one, cloudflare-one-migrations, durable-objects, flagship, frameworks-on-cloudflare and 13 more
+
+```bash
+npx skills add cloudflare/skills
+```
+
+3.8k stars. License: Apache-2.0. 5 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [632f781](https://github.com/cloudflare/skills/tree/632f781b4a1f889050af7dbf70e83375135ba1ad) on 2026-12-31.

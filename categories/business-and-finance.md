@@ -31,3 +31,17 @@ npx skills add phuryn/pm-skills
 ```
 
 29.1k stars. License: MIT. No code files in its skills. Reviewed at [9af7bfd](https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef) on 2026-12-29.
+
+## [romainsimon/paperasse](https://github.com/romainsimon/paperasse)
+
+Help with French accounting, tax and property paperwork, mostly in French. Treat what it produces as drafts, since it does not replace a licensed professional.
+
+**Best for:** Freelancers and small business owners dealing with French admin
+
+**Skills inside (6):** commissaire-aux-comptes, comptable, controleur-fiscal, fiscaliste, notaire, syndic
+
+```bash
+npx skills add romainsimon/paperasse
+```
+
+2.7k stars. License: MIT. 26 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [ae70cb5](https://github.com/romainsimon/paperasse/tree/ae70cb546096eee9afc61bd504e40746ee674266) on 2026-12-31.

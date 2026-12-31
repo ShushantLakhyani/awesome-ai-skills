@@ -14,7 +14,7 @@ Matt Pocock's own daily toolkit. Get your plan grilled until the holes show, tur
 npx skills add mattpocock/skills
 ```
 
-361k stars. License: MIT. 4 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [558baad](https://github.com/mattpocock/skills/tree/558baad362af1352fb24c7998d758ba15ed8d581) on 2026-12-29.
+362k stars. License: MIT. 4 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [558baad](https://github.com/mattpocock/skills/tree/558baad362af1352fb24c7998d758ba15ed8d581) on 2026-12-29.
 
 ## [obra/superpowers](https://github.com/obra/superpowers)
 
@@ -28,4 +28,18 @@ Makes your agent slow down and work like a careful engineer: talk the idea throu
 npx skills add obra/superpowers
 ```
 
-345k stars. License: MIT. 7 code files in its skills, so read before you run. Its plugin version includes hooks, which run on their own. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [522986d](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195) on 2026-12-29.
+346k stars. License: MIT. 7 code files in its skills, so read before you run. Its plugin version includes hooks, which run on their own. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [522986d](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195) on 2026-12-29.
+
+## [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
+
+A full set of engineering habits for your agent, from writing the spec through planning, building, testing, review and shipping.
+
+**Best for:** Developers who want their agent to work like a careful teammate
+
+**Skills inside (26):** accessibility-engineering, api-and-interface-design, browser-testing-with-devtools, ci-cd-and-automation, code-review-and-quality, code-simplification, constraint-driven-development, context-engineering, debugging-and-error-recovery, deprecation-and-migration, documentation-and-adrs, doubt-driven-development and 14 more
+
+```bash
+npx skills add addyosmani/agent-skills
+```
+
+127k stars. License: MIT. 3 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [abeb209](https://github.com/addyosmani/agent-skills/tree/abeb209c43eb9fff62ab078d48c16d8d11d6257c) on 2026-12-31.

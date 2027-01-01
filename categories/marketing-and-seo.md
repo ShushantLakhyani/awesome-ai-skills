@@ -14,4 +14,4 @@ A whole marketing desk in one repo: SEO, ads, cold email, pricing, A/B tests, ch
 npx skills add coreyhaines31/marketingskills
 ```
 
-70.1k stars. License: MIT. 31 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [47035bb](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234) on 2026-12-29.
+70.4k stars. License: MIT. 31 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [47035bb](https://github.com/coreyhaines31/marketingskills/tree/47035bbd89c1b472dc54c011189d234d68e9c234) on 2026-12-29.

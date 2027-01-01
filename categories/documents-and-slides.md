@@ -14,7 +14,7 @@ Anthropic's own collection. Covers PDFs, Word, Excel and PowerPoint, plus design
 npx skills add anthropics/skills
 ```
 
-213k stars. License: Varies by skill. 58 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [719bc4d](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070) on 2026-12-29.
+214k stars. License: Varies by skill. 58 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [719bc4d](https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070) on 2026-12-29.
 
 Reviewer's note on scan warnings: Two hits are install lines and a warning about untrusted ones in Anthropic's own command line docs. The others are code comments explaining how a script refuses to read private keys.
 
@@ -30,7 +30,7 @@ Clean, editorial looking diagrams and charts as web files you can export to imag
 npx skills add cathrynlavery/diagram-design
 ```
 
-84.9k stars. License: MIT. 12 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [faa9d4f](https://github.com/cathrynlavery/diagram-design/tree/faa9d4fdd6a57736fa5061c33e97e0e6ce86b16f) on 2026-12-31.
+85.0k stars. License: MIT. 12 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [faa9d4f](https://github.com/cathrynlavery/diagram-design/tree/faa9d4fdd6a57736fa5061c33e97e0e6ce86b16f) on 2026-12-31.
 
 ## [tw93/Kami](https://github.com/tw93/Kami)
 
@@ -45,3 +45,17 @@ npx skills add tw93/Kami
 ```
 
 13.4k stars. License: MIT. 30 code files in its skills, so read before you run. Some skills mention network requests. Reviewed at [6cafcbc](https://github.com/tw93/Kami/tree/6cafcbccc200dc0bed295219915a3c8034150501) on 2026-12-30.
+
+## [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer)
+
+Turns explanations, plans and code changes into styled web pages with diagrams and slides. Narration can use a paid voice service if a matching key is already set.
+
+**Best for:** People who understand things faster when they can see them
+
+**Skills inside (1):** visual-explainer
+
+```bash
+npx skills add nicobailon/visual-explainer
+```
+
+12.0k stars. License: MIT. 20 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [916b212](https://github.com/nicobailon/visual-explainer/tree/916b21212eac7ed002d00ef5dd12695099775521) on 2027-01-01.

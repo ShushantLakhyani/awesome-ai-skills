@@ -31,3 +31,19 @@ npx skills add cloudflare/skills
 ```
 
 3.8k stars. License: Apache-2.0. 5 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [632f781](https://github.com/cloudflare/skills/tree/632f781b4a1f889050af7dbf70e83375135ba1ad) on 2026-12-31.
+
+## [resend/resend-skills](https://github.com/resend/resend-skills)
+
+Resend's official skills for sending and receiving email from your app and building email templates. The connected server can send real email from your account.
+
+**Best for:** Developers adding email to a product
+
+**Skills inside (5):** agent-email-inbox, email-best-practices, react-email, resend, resend-cli
+
+```bash
+npx skills add resend/resend-skills
+```
+
+230 stars. License: MIT. 1 code file in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [f3a860e](https://github.com/resend/resend-skills/tree/f3a860e377356ddd3de7f82da63409fedf59400b) on 2027-01-01.
+
+Reviewer's note on scan warnings: The flagged line is Tailscale's own installer, shown as a step in an optional guide for receiving email on your own machine. That setup opens a local port to the internet.

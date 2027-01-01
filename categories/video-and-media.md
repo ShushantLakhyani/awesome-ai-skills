@@ -18,6 +18,20 @@ npx skills add heygen-com/hyperframes
 
 Reviewer's note on scan warnings: The flagged line only lists AWS sign in options as a requirement for the optional cloud rendering that you run yourself.
 
+## [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
+
+Edit video and audio by saying what you want: cuts, captions, vertical crops and loudness, done on your own machine. It ships ready built programs and may install FFmpeg.
+
+**Best for:** Creators who want routine edits without opening an editor
+
+**Skills inside (1):** ffmpeg-skill
+
+```bash
+npx skills add kajisho5/ffmpeg-skill
+```
+
+19.9k stars. License: MIT. No code files in its skills. Reviewed at [11ec2d4](https://github.com/kajisho5/ffmpeg-skill/tree/11ec2d4ca2dedc1c8a02fafa8a717baded1e20a7) on 2027-01-01.
+
 ## [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 
 Directs your agent to make launch films and motion graphics from code. It can fetch stock media and sounds from other sites, so check their licenses before you publish.
@@ -30,4 +44,4 @@ Directs your agent to make launch films and motion graphics from code. It can fe
 npx skills add Leonxlnx/cinetic
 ```
 
-16.5k stars. License: MIT. 287 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [07e41b2](https://github.com/Leonxlnx/cinetic/tree/07e41b240ad41e3831732b2257e491882b6c4ef3) on 2026-12-30.
+17.0k stars. License: MIT. 287 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [07e41b2](https://github.com/Leonxlnx/cinetic/tree/07e41b240ad41e3831732b2257e491882b6c4ef3) on 2026-12-30.

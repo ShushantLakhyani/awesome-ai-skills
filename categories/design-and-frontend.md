@@ -15,3 +15,17 @@ npx skills add pbakaus/impeccable
 ```
 
 134k stars. License: Apache-2.0. 6 code files in its skills, so read before you run. Its plugin version includes hooks, which run on their own. Some skills mention network requests. Reviewed at [98b3a9d](https://github.com/pbakaus/impeccable/tree/98b3a9d307d5e2477bac5fba66b557c8728bf3ad) on 2026-12-29.
+
+## [fournarin/claymation](https://github.com/fournarin/claymation)
+
+Your agent writes clay style stop motion scenes, loops and small games, then renders them on your machine to video, GIF or 3D files. It is a very young project.
+
+**Best for:** Makers who want a handmade look for a site, a post or a game
+
+**Skills inside (1):** claymation
+
+```bash
+npx skills add fournarin/claymation
+```
+
+2.2k stars. License: MIT. 33 code files in its skills, so read before you run. Reviewed at [5d309d4](https://github.com/fournarin/claymation/tree/5d309d482b9fa54df2f1e4cfb1675aecc7e9d879) on 2027-01-01.

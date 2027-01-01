@@ -14,7 +14,7 @@ Paste in a stiff draft and get back something that sounds like you wrote it. It 
 npx skills add blader/humanizer
 ```
 
-86.1k stars. License: MIT. No code files in its skills. Reviewed at [897c4c2](https://github.com/blader/humanizer/tree/897c4c2d4ba6af94e842382c0a1df9fea419e121) on 2026-12-29.
+86.3k stars. License: MIT. No code files in its skills. Reviewed at [897c4c2](https://github.com/blader/humanizer/tree/897c4c2d4ba6af94e842382c0a1df9fea419e121) on 2026-12-29.
 
 ## [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing)
 
@@ -31,3 +31,17 @@ npx skills add conorbronsdon/avoid-ai-writing
 7.1k stars. License: MIT. 112 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [c24900b](https://github.com/conorbronsdon/avoid-ai-writing/tree/c24900b86ac6059469b3d3de86f16dc1270498fb) on 2026-12-31.
 
 Reviewer's note on scan warnings: The flagged lines are test cases that plant a fake instruction inside sample text, to check that the skill treats it as text and does not obey it.
+
+## [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish)
+
+Helps your agent write in plain, short English based on a technical writing standard. It is unofficial, and its plugin adds checks that run after each reply.
+
+**Best for:** Anyone writing instructions that people must not misread
+
+**Skills inside (1):** simple-english
+
+```bash
+npx skills add AminBlg/SimpleEnglish
+```
+
+5.0k stars. License: MIT. 3 code files in its skills, so read before you run. Some skills mention network requests. Reviewed at [1f90ffd](https://github.com/AminBlg/SimpleEnglish/tree/1f90ffd6eb1de9f43b7e577c7eeeb89b38610639) on 2027-01-01.

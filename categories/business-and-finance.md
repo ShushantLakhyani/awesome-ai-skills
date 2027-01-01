@@ -30,7 +30,7 @@ Product management frameworks your agent can walk you through: customer discover
 npx skills add phuryn/pm-skills
 ```
 
-29.1k stars. License: MIT. No code files in its skills. Reviewed at [9af7bfd](https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef) on 2026-12-29.
+29.2k stars. License: MIT. No code files in its skills. Reviewed at [9af7bfd](https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef) on 2026-12-29.
 
 ## [romainsimon/paperasse](https://github.com/romainsimon/paperasse)
 

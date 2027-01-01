@@ -30,7 +30,7 @@ Helps you trace family history across the former Soviet Union and Russian Empire
 npx skills add DenisSergeevitch/ex-ussr-kinship-research
 ```
 
-3.9k stars. License: MIT. 66 code files in its skills, so read before you run. Some skills mention network requests. Reviewed at [f146bc7](https://github.com/DenisSergeevitch/ex-ussr-kinship-research/tree/f146bc76363cf47bcfc1661cddf82090864eb250) on 2026-12-30.
+4.0k stars. License: MIT. 66 code files in its skills, so read before you run. Some skills mention network requests. Reviewed at [f146bc7](https://github.com/DenisSergeevitch/ex-ussr-kinship-research/tree/f146bc76363cf47bcfc1661cddf82090864eb250) on 2026-12-30.
 
 ## [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize)
 
@@ -44,4 +44,18 @@ Turns a question into a step by step interactive lesson in a single web page, wi
 npx skills add Aaryan1524/Visualize
 ```
 
-3.4k stars. License: MIT. 559 code files in its skills, so read before you run. Some skills mention network requests. Reviewed at [7acb74b](https://github.com/Aaryan1524/Visualize/tree/7acb74bc8aa800a1290f4f4fcf1f7b352c13e29b) on 2026-12-31.
+3.5k stars. License: MIT. 559 code files in its skills, so read before you run. Some skills mention network requests. Reviewed at [7acb74b](https://github.com/Aaryan1524/Visualize/tree/7acb74bc8aa800a1290f4f4fcf1f7b352c13e29b) on 2026-12-31.
+
+## [Weizhena/Deep-Research-skills](https://github.com/Weizhena/Deep-Research-skills)
+
+Breaks a big question into an outline, researches each item in parallel and turns the findings into a report. It can burn through a lot of tokens.
+
+**Best for:** Anyone comparing many options or writing up a topic
+
+**Skills inside (5):** research, research-add-fields, research-add-items, research-deep, research-report
+
+```bash
+npx skills add Weizhena/Deep-Research-skills
+```
+
+2.8k stars. License: MIT. 2 code files in its skills, so read before you run. Reviewed at [6ce38f6](https://github.com/Weizhena/Deep-Research-skills/tree/6ce38f60e3f8b22502c29873f96503a4e0c5addb) on 2027-01-01.

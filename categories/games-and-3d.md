@@ -14,7 +14,7 @@ Makes 2D game sprites, animations and maps with your agent. If it finds an image
 npx skills add 0x0funky/agent-sprite-forge
 ```
 
-15.1k stars. License: MIT. 120 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [b04eff2](https://github.com/0x0funky/agent-sprite-forge/tree/b04eff2879d7197150dc0cc62ced638d3f0ddeb8) on 2026-12-31.
+16.1k stars. License: MIT. 120 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [b04eff2](https://github.com/0x0funky/agent-sprite-forge/tree/b04eff2879d7197150dc0cc62ced638d3f0ddeb8) on 2026-12-31.
 
 ## [xikhar/pixelcore](https://github.com/xikhar/pixelcore)
 
@@ -28,7 +28,7 @@ A pixel art engine and skill for building animated scenes, loops and small games
 npx skills add xikhar/pixelcore
 ```
 
-4.0k stars. License: MIT. 336 code files in its skills, so read before you run. Some skills mention network requests. Reviewed at [d136d71](https://github.com/xikhar/pixelcore/tree/d136d716ee02b6f2df9df9ccdcaea386108ba0e3) on 2026-12-30.
+4.1k stars. License: MIT. 336 code files in its skills, so read before you run. Some skills mention network requests. Reviewed at [d136d71](https://github.com/xikhar/pixelcore/tree/d136d716ee02b6f2df9df9ccdcaea386108ba0e3) on 2026-12-30.
 
 ## [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything)
 

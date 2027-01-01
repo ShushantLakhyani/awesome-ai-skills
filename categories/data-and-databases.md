@@ -28,4 +28,4 @@ Neon's official skills for its hosted Postgres and related services. With no acc
 npx skills add neondatabase/agent-skills
 ```
 
-132 stars. License: Apache-2.0. No code files in its skills. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [9c0961b](https://github.com/neondatabase/agent-skills/tree/9c0961b7dfac3754e731f23316cc7dea3d21ff81) on 2026-12-31.
+133 stars. License: Apache-2.0. No code files in its skills. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [9c0961b](https://github.com/neondatabase/agent-skills/tree/9c0961b7dfac3754e731f23316cc7dea3d21ff81) on 2026-12-31.

@@ -14,7 +14,7 @@ Matt Pocock's own daily toolkit. Get your plan grilled until the holes show, tur
 npx skills add mattpocock/skills
 ```
 
-363k stars. License: MIT. 4 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [558baad](https://github.com/mattpocock/skills/tree/558baad362af1352fb24c7998d758ba15ed8d581) on 2026-12-29.
+365k stars. License: MIT. 4 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [558baad](https://github.com/mattpocock/skills/tree/558baad362af1352fb24c7998d758ba15ed8d581) on 2026-12-29.
 
 ## [obra/superpowers](https://github.com/obra/superpowers)
 
@@ -28,7 +28,7 @@ Makes your agent slow down and work like a careful engineer: talk the idea throu
 npx skills add obra/superpowers
 ```
 
-346k stars. License: MIT. 7 code files in its skills, so read before you run. Its plugin version includes hooks, which run on their own. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [522986d](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195) on 2026-12-29.
+347k stars. License: MIT. 7 code files in its skills, so read before you run. Its plugin version includes hooks, which run on their own. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [522986d](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195) on 2026-12-29.
 
 ## [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
 
@@ -43,6 +43,20 @@ npx skills add addyosmani/agent-skills
 ```
 
 127k stars. License: MIT. 3 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [abeb209](https://github.com/addyosmani/agent-skills/tree/abeb209c43eb9fff62ab078d48c16d8d11d6257c) on 2026-12-31.
+
+## [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin)
+
+A plan, build, review and learn routine for coding agents. Some modes push or merge code on their own, and some reviews send code to a second AI provider.
+
+**Best for:** Developers ready to hand their agent bigger pieces of work
+
+**Skills inside (35):** afg, ce-babysit-pr, ce-bakeoff, ce-brainstorm, ce-code-review, ce-commit-push-pr, ce-compound, ce-debug, ce-doc-review, ce-dogfood, ce-explain, ce-handoff and 23 more
+
+```bash
+npx skills add EveryInc/compound-engineering-plugin
+```
+
+26.6k stars. License: MIT. 40 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [7e3912e](https://github.com/EveryInc/compound-engineering-plugin/tree/7e3912e7db11ccf9f02419534184531f128a9acd) on 2027-01-02.
 
 ## [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli)
 

@@ -14,7 +14,21 @@ Makes 2D game sprites, animations and maps with your agent. If it finds an image
 npx skills add 0x0funky/agent-sprite-forge
 ```
 
-16.1k stars. License: MIT. 120 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [b04eff2](https://github.com/0x0funky/agent-sprite-forge/tree/b04eff2879d7197150dc0cc62ced638d3f0ddeb8) on 2026-12-31.
+16.8k stars. License: MIT. 120 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [b04eff2](https://github.com/0x0funky/agent-sprite-forge/tree/b04eff2879d7197150dc0cc62ced638d3f0ddeb8) on 2026-12-31.
+
+## [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)
+
+Blender workflows for modeling, materials, animation, rendering and export checks. It is an unofficial young project whose scripts can overwrite files, so work on copies.
+
+**Best for:** 3D artists who want an agent to handle the fiddly steps
+
+**Skills inside (28):** blender-addon-development, blender-animation, blender-asset-qa, blender-camera-framing, blender-character-rigging, blender-clothing, blender-compositing, blender-core, blender-environment-kits, blender-export-pipelines, blender-facial-shapekeys, blender-game-optimization and 16 more
+
+```bash
+npx skills add EL4CTEO/blender-skills
+```
+
+8.9k stars. License: MIT. 51 code files in its skills, so read before you run. Reviewed at [b41afe2](https://github.com/EL4CTEO/blender-skills/tree/b41afe28b202d88502666979493aaf093e3fccef) on 2027-01-02.
 
 ## [xikhar/pixelcore](https://github.com/xikhar/pixelcore)
 

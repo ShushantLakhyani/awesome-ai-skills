@@ -29,3 +29,17 @@ npx skills add expo/skills
 ```
 
 4.5k stars. License: MIT. 3 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [759923e](https://github.com/expo/skills/tree/759923e0f388dbdab41d014a47fbf87a74bf6621) on 2027-01-01.
+
+## [WordPress/agent-skills](https://github.com/WordPress/agent-skills)
+
+Skills from the WordPress project for blocks, themes, plugins and command line upkeep. They were drafted with AI from the official docs and then reviewed by people.
+
+**Best for:** Anyone building or looking after a WordPress site
+
+**Skills inside (20):** blueprint, wordpress-router, wp-abilities-api, wp-abilities-audit, wp-abilities-verify, wp-ability-development, wp-block-development, wp-block-themes, wp-env, wp-interactivity-api, wp-patterns, wp-performance and 8 more
+
+```bash
+npx skills add WordPress/agent-skills
+```
+
+2.5k stars. License: GPL. 7 code files in its skills, so read before you run. Some skills mention network requests. Reviewed at [e6d9f2b](https://github.com/WordPress/agent-skills/tree/e6d9f2b65f9d18c991c697423268418bf73cd498) on 2027-01-02.

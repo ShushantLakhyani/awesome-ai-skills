@@ -14,7 +14,7 @@ Anthropic's role-based plugins for sales, finance, legal, marketing, small busin
 npx skills add anthropics/knowledge-work-plugins
 ```
 
-38.8k stars. License: Apache-2.0. 26 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [cda82fc](https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859) on 2026-12-30.
+38.9k stars. License: Apache-2.0. 26 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [cda82fc](https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859) on 2026-12-30.
 
 Reviewer's note on scan warnings: The flagged lines all show the official Nextflow install command in the bio research skill, as setup help or a suggested fix. The check script only prints it.
 

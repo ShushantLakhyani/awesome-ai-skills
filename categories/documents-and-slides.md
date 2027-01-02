@@ -30,7 +30,7 @@ Clean, editorial looking diagrams and charts as web files you can export to imag
 npx skills add cathrynlavery/diagram-design
 ```
 
-85.0k stars. License: MIT. 12 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [faa9d4f](https://github.com/cathrynlavery/diagram-design/tree/faa9d4fdd6a57736fa5061c33e97e0e6ce86b16f) on 2026-12-31.
+85.1k stars. License: MIT. 12 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [faa9d4f](https://github.com/cathrynlavery/diagram-design/tree/faa9d4fdd6a57736fa5061c33e97e0e6ce86b16f) on 2026-12-31.
 
 ## [tw93/Kami](https://github.com/tw93/Kami)
 
@@ -59,3 +59,17 @@ npx skills add nicobailon/visual-explainer
 ```
 
 12.0k stars. License: MIT. 20 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [916b212](https://github.com/nicobailon/visual-explainer/tree/916b21212eac7ed002d00ef5dd12695099775521) on 2027-01-01.
+
+## [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html)
+
+Turns a hard answer into a one page visual explainer you can open in a browser. The agent may reach for it often, even when you did not ask.
+
+**Best for:** People who get lost in long walls of chat text
+
+**Skills inside (1):** answer-me-with-html
+
+```bash
+npx skills add QingYunA/answer-me-with-html
+```
+
+7.3k stars. License: MIT. 1 code file in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [0cb929d](https://github.com/QingYunA/answer-me-with-html/tree/0cb929d89232ab64a70c96620410f026a43b087a) on 2027-01-02.

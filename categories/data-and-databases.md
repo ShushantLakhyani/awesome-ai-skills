@@ -16,6 +16,22 @@ npx skills add supabase/agent-skills
 
 3.3k stars. License: MIT. No code files in its skills. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [c9be0e9](https://github.com/supabase/agent-skills/tree/c9be0e931b7930f7d02126d04774d904c381e7d7) on 2026-12-30.
 
+## [mongodb/agent-skills](https://github.com/mongodb/agent-skills)
+
+MongoDB's official skills for schema design, queries, search and performance. The agent may read sample documents from your database, so mind what is in it.
+
+**Best for:** Developers building on MongoDB
+
+**Skills inside (10):** mongodb, mongodb-atlas-stream-processing, mongodb-connection, mongodb-mcp-setup, mongodb-natural-language-querying, mongodb-qe-size-estimation, mongodb-query-optimizer, mongodb-schema-design, mongodb-search-and-ai, review-skill
+
+```bash
+npx skills add mongodb/agent-skills
+```
+
+226 stars. License: Apache-2.0. 2 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [8ac2ad5](https://github.com/mongodb/agent-skills/tree/8ac2ad547e92e29c2c4e4ceb692088a214e14967) on 2027-01-02.
+
+Reviewer's note on scan warnings: The flagged lines show Anthropic's Claude Code installer as a setup step in the maintainers' own review tool, which is outside the plugins.
+
 ## [neondatabase/agent-skills](https://github.com/neondatabase/agent-skills)
 
 Neon's official skills for its hosted Postgres and related services. With no account, the agent may set up a temporary database that expires after 72 hours.

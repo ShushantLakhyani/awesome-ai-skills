@@ -14,7 +14,7 @@ A huge science library for agents, from genomics and drug discovery to astronomy
 npx skills add K-Dense-AI/scientific-agent-skills
 ```
 
-62.3k stars. License: MIT. 530 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [cf1d86a](https://github.com/K-Dense-AI/scientific-agent-skills/tree/cf1d86a151032053f89089b79f24642240b754cb) on 2026-12-29.
+62.4k stars. License: MIT. 530 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [cf1d86a](https://github.com/K-Dense-AI/scientific-agent-skills/tree/cf1d86a151032053f89089b79f24642240b754cb) on 2026-12-29.
 
 Reviewer's note on scan warnings: Two hits are documented install lines from the tools those skills cover, and one is a safety page that quotes a prompt attack to warn about it.
 

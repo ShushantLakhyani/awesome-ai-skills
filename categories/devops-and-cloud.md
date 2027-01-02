@@ -14,7 +14,7 @@ Google's own skills, mostly for Google Cloud. Many ask the agent to tag calls to
 npx skills add google/skills
 ```
 
-28.0k stars. License: Apache-2.0. 319 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [aa26401](https://github.com/google/skills/tree/aa26401c87c91299c5482fe141509b6f802979a5) on 2026-12-30.
+28.1k stars. License: Apache-2.0. 319 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [aa26401](https://github.com/google/skills/tree/aa26401c87c91299c5482fe141509b6f802979a5) on 2026-12-30.
 
 Reviewer's note on scan warnings: The flagged lines are Google's Genkit installer, a read-only check sent to your own VM as base64, a fake attack prompt for testing Model Armor, and two rules about how to report results to you.
 
@@ -31,6 +31,22 @@ npx skills add cloudflare/skills
 ```
 
 3.8k stars. License: Apache-2.0. 5 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [632f781](https://github.com/cloudflare/skills/tree/632f781b4a1f889050af7dbf70e83375135ba1ad) on 2026-12-31.
+
+## [grafana/skills](https://github.com/grafana/skills)
+
+Grafana's official skills for dashboards, logs, traces and load testing with k6. Only load test sites you own or have permission to test.
+
+**Best for:** Teams that watch their systems with Grafana
+
+**Skills inside (54):** adaptive-metrics, admin, admission-control, alerting-irm, alloy, app-observability, app-sdk-concepts, assistant-mcp, audit-and-reduce-dependencies, beyla, check-npm, cloud-integrations and 42 more
+
+```bash
+npx skills add grafana/skills
+```
+
+346 stars. License: Apache-2.0. 41 code files in its skills, so read before you run. Some skills can use an API key or token. Some skills mention network requests. Reviewed at [dabe5c7](https://github.com/grafana/skills/tree/dabe5c7b560e7db1067efd0e9a62be3204cd18e8) on 2027-01-02.
+
+Reviewer's note on scan warnings: One flagged line names the AWS credentials file as a sign in option. The other two tell the agent to ignore instructions found on a page it is testing.
 
 ## [resend/resend-skills](https://github.com/resend/resend-skills)
 
